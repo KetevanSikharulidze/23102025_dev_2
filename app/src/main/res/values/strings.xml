@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">23102025-dev-2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home_fragment">home Fragment</string>
+    <string name="hello_search_fragment">\n</string>
+    <string name="profile_page">Profile page</string>
+</resources>
